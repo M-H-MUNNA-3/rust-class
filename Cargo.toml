@@ -1,0 +1,22 @@
+
+
+[package]
+name = "docs"
+version = "0.1.1"
+edition = "2024"
+default-run = "docs"
+
+
+[[bin]]
+name = "fn"
+path = "src/Back_to_basics/functions.rs"
+
+[[bin]]
+name = "ds"
+path = "src/Back_to_basics/ds.rs"
+
+[[bin]]
+name = "con"
+path = "src/Back_to_basics/conversion.rs"
+
+
